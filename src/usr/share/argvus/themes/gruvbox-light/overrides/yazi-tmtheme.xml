@@ -208,7 +208,7 @@
 		</dict>
 		<dict>
 			<key>name</key>
-			<string>Assignment, Comparision Operators</string>
+			<string>Assignment, Comparison Operators</string>
 			<key>scope</key>
 			<string>keyword.operator.comparison, keyword.operator.assignment</string>
 			<key>settings</key>
